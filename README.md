@@ -20,5 +20,5 @@ A 70% reduction in cart abandonment can potentially lead to a ~$1 million annual
 Overall, Our group had difficulties in creating the cart abandonment flag. There are numerous ways that a cart can be identified as abandoned. Therefore, we spent a lot of time conceptualizing how to identify an abandoned cart, so we can contextualize the data appropriately. 
 
 ## Lessons Learned.
-The major lessons learned from this project is that the EDA truly sets the foundation for the modeling. It was during the EDA phase that we realized there were so many ways we could identify/flag abandoned carts. If we did not spend so much time working through the EDA/abandonment flag, our modeling would have been inaccurate and disparate
+The major lessons learned from this project is that the EDA truly sets the foundation for the modeling. It was during the EDA phase that we realized there were so many ways we could identify/flag abandoned carts. If we did not spend so much time working through the EDA/abandonment flag, our modeling would have been inaccurate and disparate.
 
